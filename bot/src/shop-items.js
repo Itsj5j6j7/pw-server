@@ -1,8 +1,77 @@
 // Ko-fi shop items for pets and drone trails, keyed by the end of the item's Ko-fi link
-// (ko-fi.com/s/<code>, the "direct_link_code" in the shop order). Filled in by hand until /shop add exists.
-// kind 'pet': the pet name (mods/pets, propwash.pets.<name>). kind 'trail': the admins' preset name
-// (propwash.trails.preset.<name>), which also gets propwash.trails.use. Renaming a sold item's preset
+// (ko-fi.com/s/<code>, the "direct_link_code" in the shop order). Every live item on ko-fi.com/propwashfpv/shop
+// (2026-12-02); a new Ko-fi item needs its line here before an order for it can be given.
+// kind 'pet': the pet name (mods/pets, propwash.pets.<name>; the server logs them as "Pets: [...]").
+// kind 'trail': the admins' preset name (propwash.trails.preset.<name>). Renaming a sold item's preset
 // takes it from the buyers, so keep these names.
 module.exports = {
-    // 'abc123xyz': { kind: 'pet', name: 'example' },
+    // Trails
+    '3b27be2b48': { kind: 'trail', name: 'cherry' },
+    '232adef616': { kind: 'trail', name: 'cloud' },
+    'eeefa9314f': { kind: 'trail', name: 'flame' },
+    'fd7702965f': { kind: 'trail', name: 'snow' },
+    '46ffddb373': { kind: 'trail', name: 'soul' },
+    '06570cfe4e': { kind: 'trail', name: 'sparks' },
+    '16190f41b8': { kind: 'trail', name: 'stardust' },
+
+    // Animal pets
+    'dcf44763bb': { kind: 'pet', name: 'armadillo' },
+    'b62777bce5': { kind: 'pet', name: 'axolotl' },
+    'b52b43f915': { kind: 'pet', name: 'bee' },
+    '63ea8c0ac7': { kind: 'pet', name: 'camel' },
+    '114e2a9341': { kind: 'pet', name: 'cat' }, // Kitten Pet
+    'd1d0a86581': { kind: 'pet', name: 'chicken' },
+    '1ae8a97dbd': { kind: 'pet', name: 'cow' },
+    'b255446625': { kind: 'pet', name: 'donkey' },
+    '5b5082fabb': { kind: 'pet', name: 'fox' },
+    '379105e559': { kind: 'pet', name: 'goat' },
+    '5da05f4e7e': { kind: 'pet', name: 'happy_ghast' },
+    'dc8f8d400d': { kind: 'pet', name: 'horse' },
+    '87e0763f81': { kind: 'pet', name: 'llama' },
+    '997535fa20': { kind: 'pet', name: 'mooshroom' },
+    'ad6529f2ba': { kind: 'pet', name: 'mule' },
+    'aa6c0f3994': { kind: 'pet', name: 'ocelot' },
+    'dc6aa14533': { kind: 'pet', name: 'panda' },
+    'b0df084b3f': { kind: 'pet', name: 'parrot' },
+    'ae00078c26': { kind: 'pet', name: 'pig' },
+    '550f978ebe': { kind: 'pet', name: 'polar_bear' },
+    '8c77d0b38a': { kind: 'pet', name: 'rabbit' },
+    '6f7a3bfb9b': { kind: 'pet', name: 'sheep' },
+    '32bb50e804': { kind: 'pet', name: 'sniffer' },
+    '80915af73b': { kind: 'pet', name: 'strider' },
+    '45172e83f7': { kind: 'pet', name: 'turtle' },
+    'aa18e2fc77': { kind: 'pet', name: 'wolf' },
+
+    // Drone pets
+    '2a653d6f32': { kind: 'pet', name: 'whoop' },
+    '716d2a4206': { kind: 'pet', name: 'cinewhoop' },
+    'd2270f36dd': { kind: 'pet', name: 'freestyle' },
+    'b444f9e259': { kind: 'pet', name: 'racer' },
+    '92ec726189': { kind: 'pet', name: 'long_range' },
+    '04dba3cff8': { kind: 'pet', name: 'compact' },
+    '8fb993fc5c': { kind: 'pet', name: 'tour' },
+    '5599703adb': { kind: 'pet', name: 'cine' },
+    '7efd0b8e76': { kind: 'pet', name: 'whoop65_race_1s' },
+    '8ee148c37a': { kind: 'pet', name: 'whoop75_1s' },
+    'bf043c88ac': { kind: 'pet', name: 'whoop85_2s' },
+    '02287b40c5': { kind: 'pet', name: 'toothpick2_2s' },
+    '56b44c75fc': { kind: 'pet', name: 'toothpick3_4s' },
+    '9451879617': { kind: 'pet', name: 'toothpick35_6s' },
+    'c1bde88f5d': { kind: 'pet', name: 'cinewhoop25_4s' },
+    'b5b81cd2af': { kind: 'pet', name: 'cinewhoop35_6s' },
+    'ff8aee7103': { kind: 'pet', name: 'bash5_6s' },
+    'd30bd7211f': { kind: 'pet', name: 'squashed5_6s' },
+    'f8fceda09c': { kind: 'pet', name: 'deadcat5_6s' },
+    '2a701bb9e6': { kind: 'pet', name: 'race5_4s' },
+    '563abd403e': { kind: 'pet', name: 'race5_6s' },
+    '237bcfe550': { kind: 'pet', name: 'hframe5_6s' },
+    '89e14b8e97': { kind: 'pet', name: 'lr4_6s_lion' },
+    '4b5151e339': { kind: 'pet', name: 'lr6_6s' },
+    '24306a8bfb': { kind: 'pet', name: 'lr7_deadcat_lion' },
+    'da91ef97c9': { kind: 'pet', name: 'lr7_8s' },
+    '2e1d60639a': { kind: 'pet', name: 'lr8_6s_lion' },
+    '44b8986339': { kind: 'pet', name: 'xclass10_6s' },
+    '1b53f328e8': { kind: 'pet', name: 'xclass12_8s' },
+    'c033d5c865': { kind: 'pet', name: 'xclass13_8s' },
+    '6f963de06f': { kind: 'pet', name: 'xclass13h_8s' },
 };

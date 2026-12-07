@@ -18,11 +18,11 @@ record Config(String apiUrl, String apiKey, int heartbeatSeconds, int batchMs, i
 		return value == null || value.isBlank() ? fallback : value;
 	}
 
-	/** Missing file: writes the defaults. Settings missing from the file keep their default. */
+	/** Missing file: writes the defaults, then reads it like any other (so the environment still applies on the first start).
+	 * Settings missing from the file keep their default. */
 	static Config load(Path path) throws Exception {
 		if (!Files.exists(path)) {
 			Files.writeString(path, GSON.toJson(DEFAULTS));
-			return DEFAULTS;
 		}
 
 		JsonObject json = GSON.toJsonTree(DEFAULTS).getAsJsonObject();
